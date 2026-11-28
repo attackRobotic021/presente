@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Um presente para você ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="game-container">
+    <header class="game-header">
+      <h1>♡ Um presente para você ♡</h1>
+      <p>PLAYER 1 — LOVE QUEST</p>
+    </header>
+
+    <div class="game-frame">
+      <canvas id="gameCanvas" width="800" height="450"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="panel">
+          <h2 id="overlayTitle">Um presente especial ♡</h2>
+          <p id="overlayText">
+            Prepare-se para uma aventura.
+          </p>
+          <div id="overlayButtons">
+            <button id="startButton">COMEÇAR JOGO</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="movement">
+        <button id="leftButton" aria-label="Andar para esquerda">◀</button>
+        <button id="rightButton" aria-label="Andar para direita">▶</button>
+      </div>
+      <button id="jumpButton">PULAR ↑</button>
+    </div>
+
+    <p class="instructions">
+      Use ← → para andar e ESPAÇO para pular.
+    </p>
+
+    <footer>FEITO COM CARINHO ♡</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

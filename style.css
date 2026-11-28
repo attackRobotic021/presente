@@ -1,0 +1,51 @@
+
+/* MENSAGENS ADAPTADAS PARA CELULAR */
+.overlay {
+  overflow-y: auto;
+  align-items: center;
+  padding: 12px;
+}
+
+.panel {
+  max-height: 90%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.panel p {
+  overflow-wrap: break-word;
+}
+
+/* Ajustes para telas pequenas */
+@media (max-width: 600px) {
+  .overlay {
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .panel {
+    width: 100%;
+    max-height: 100%;
+    margin: auto 0;
+    padding: 15px;
+  }
+
+  .panel p {
+    max-height: 48vh;
+    overflow-y: auto;
+    padding-right: 5px;
+    font-size: 23px;
+    line-height: 1.35;
+  }
+
+  #overlayButtons {
+    padding-top: 10px;
+    padding-bottom: 5px;
+  }
+
+  #overlayButtons button {
+    max-width: 100%;
+    line-height: 1.7;
+  }
+}
